@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>GemNeko</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="../assets/icons/icon48.png" alt="GemNeko" />
+      <div>
+        <div class="title">GemNeko</div>
+        <div class="sub" id="meta-line">加载中…</div>
+      </div>
+    </div>
+    <div class="hdr-btns">
+      <button id="btn-refresh" title="立即刷新配额">↻</button>
+      <button id="btn-options" title="打开设置">⚙</button>
+    </div>
+  </header>
+
+  <main id="content" class="content"></main>
+
+  <section class="toggles">
+    <label class="toggle-row">
+      <span>网页Gemini娘挂件</span>
+      <input type="checkbox" id="chk-widget" />
+    </label>
+    <label class="toggle-row">
+      <span>手势音效</span>
+      <input type="checkbox" id="chk-sound" />
+    </label>
+    <label class="toggle-row">
+      <span>阈值与回满通知</span>
+      <input type="checkbox" id="chk-notify" />
+    </label>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

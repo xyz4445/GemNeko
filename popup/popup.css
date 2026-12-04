@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  width: 310px;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 13px;
+}
+
+.hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  color: #fff;
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.12); }
+.title { font-weight: 700; font-size: 14px; }
+.sub { font-size: 11px; color: #c7d2fe; margin-top: 1px; }
+
+.hdr-btns { display: flex; gap: 6px; }
+.hdr-btns button {
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+.hdr-btns button:hover { background: rgba(255,255,255,0.22); }
+
+.content { padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+.card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+.card-label { font-weight: 600; color: #1e293b; }
+.card-pct { font-weight: 700; font-size: 15px; }
+.bar-bg { height: 7px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; transition: width 0.25s ease; }
+.card-sub { margin-top: 6px; font-size: 11px; color: #64748b; }
+.update-time { text-align: right; font-size: 11px; color: #64748b; padding: 0 2px; }
+
+.empty {
+  text-align: center;
+  padding: 18px 10px;
+  color: #64748b;
+  background: #fff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.toggles {
+  padding: 8px 14px 12px;
+  border-top: 1px solid #e2e8f0;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #334155;
+  cursor: pointer;
+}
+.toggle-row input { accent-color: #4f46e5; cursor: pointer; }

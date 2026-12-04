@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "GemNeko - Gemini娘配额助手",
+    "description": "Extension name"
+  },
+  "extDesc": {
+    "message": "在 Gemini 网页版实时追踪 5 小时与每周配额，并提供可交互的 Q 版 Gemini娘桌面级陪伴挂件。",
+    "description": "Extension description"
+  },
+  "extTitle": {
+    "message": "GemNeko - Gemini娘配额助手",
+    "description": "Toolbar action title"
+  }
+}

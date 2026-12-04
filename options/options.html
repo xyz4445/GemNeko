@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>GemNeko 设置</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <img src="../assets/icons/icon128.png" alt="GemNeko" />
+      <div>
+        <h1>GemNeko 设置</h1>
+        <p>Gemini 网页版配额追踪与Gemini娘陪伴挂件配置</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>Gemini娘挂件</h2>
+      <div class="row">
+        <label for="opt-widget">在 gemini.google.com 显示Gemini娘</label>
+        <input type="checkbox" id="opt-widget" />
+      </div>
+      <div class="row">
+        <label for="opt-scale">挂件缩放比例 (<span id="lbl-scale">100%</span>)</label>
+        <input type="range" id="opt-scale" min="50" max="200" step="10" />
+      </div>
+      <div class="row">
+        <label for="opt-sound">启用左键手势音效</label>
+        <input type="checkbox" id="opt-sound" />
+      </div>
+      <div class="row">
+        <label for="opt-pulse">AI 回复时轻呼吸动画与状态角标</label>
+        <input type="checkbox" id="opt-pulse" />
+      </div>
+      <div class="row">
+        <label for="opt-click-refresh">左键点击Gemini娘时自动刷新配额</label>
+        <input type="checkbox" id="opt-click-refresh" />
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>配额轮询与提醒</h2>
+      <div class="row">
+        <label for="opt-poll-enabled">启用后台定时轮询（关闭可减少接口访问）</label>
+        <input type="checkbox" id="opt-poll-enabled" />
+      </div>
+      <div class="row">
+        <label for="opt-poll">有 Gemini 标签页时轮询间隔（分钟）</label>
+        <input type="number" id="opt-poll" min="1" max="60" />
+      </div>
+      <div class="row">
+        <label for="opt-badge">扩展图标角标显示</label>
+        <select id="opt-badge">
+          <option value="max">5h / 每周取最高</option>
+          <option value="short">仅 5 小时额度</option>
+          <option value="weekly">仅每周额度</option>
+          <option value="off">关闭角标</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="opt-notify">启用桌面通知</label>
+        <input type="checkbox" id="opt-notify" />
+      </div>
+      <div class="row">
+        <label for="opt-refill">额度 100% 满血复活提醒</label>
+        <input type="checkbox" id="opt-refill" />
+      </div>
+      <div class="row">
+        <label for="opt-forecast">即将耗尽预测提醒</label>
+        <input type="checkbox" id="opt-forecast" />
+      </div>
+      <div class="row">
+        <label for="opt-thresholds">用量预警阈值（逗号分隔百分比）</label>
+        <input type="text" id="opt-thresholds" placeholder="75, 90, 100" />
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Gemini娘随机语录（每行一句）</h2>
+      <textarea id="opt-quotes" rows="7"></textarea>
+    </section>
+
+    <footer class="actions">
+      <button id="btn-test" class="btn">测试桌面提醒</button>
+      <button id="btn-reset" class="btn danger">重置缓存与统计</button>
+      <span id="status-msg" class="status"></span>
+      <button id="btn-save" class="btn primary">保存设置</button>
+    </footer>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
