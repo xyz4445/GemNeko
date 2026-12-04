@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1e1b4b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="860" height="420" rx="18" fill="url(#bg)" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 顶部标题栏 -->
+  <text x="36" y="46" font-size="22" font-weight="700" fill="#1e1b4b">GemNeko · Gemini娘配额助手</text>
+  <text x="36" y="68" font-size="12.5" fill="#64748b">按需查询防风控 · 5 小时 &amp; 每周计算额度追踪 · 9 状态桌面陪伴挂件</text>
+
+  <!-- 左侧卡片：配额气泡预览 -->
+  <g transform="translate(36, 94)" filter="url(#shadow)">
+    <rect width="310" height="260" rx="18" fill="#ffffff" stroke="#1e1b4b" stroke-width="2"/>
+    <text x="18" y="30" font-size="13.5" font-weight="700" fill="#1e1b4b">✦ Gemini 配额</text>
+    <rect x="218" y="14" width="74" height="22" rx="11" fill="#eef2ff"/>
+    <text x="255" y="29" font-size="11" font-weight="600" fill="#4f46e5" text-anchor="middle">Hydrogen</text>
+
+    <!-- 5小时行 -->
+    <text x="18" y="68" font-size="13" font-weight="600" fill="#0f172a">五小时剩余</text>
+    <text x="18" y="86" font-size="11.5" fill="#64748b">3h 46m 后重置</text>
+    <text x="242" y="79" font-size="14" font-weight="700" fill="#10b981" text-anchor="end">96%</text>
+    <circle cx="272" cy="73" r="13" fill="none" stroke="#e2e8f0" stroke-width="3.5"/>
+    <circle cx="272" cy="73" r="13" fill="none" stroke="#10b981" stroke-width="3.5" stroke-dasharray="78 82" stroke-linecap="round" transform="rotate(-90 272 73)"/>
+
+    <!-- 每周行 -->
+    <text x="18" y="124" font-size="13" font-weight="600" fill="#0f172a">每周剩余</text>
+    <text x="18" y="142" font-size="11.5" fill="#64748b">6d 5h 后重置</text>
+    <text x="242" y="135" font-size="14" font-weight="700" fill="#10b981" text-anchor="end">98%</text>
+    <circle cx="272" cy="129" r="13" fill="none" stroke="#e2e8f0" stroke-width="3.5"/>
+    <circle cx="272" cy="129" r="13" fill="none" stroke="#10b981" stroke-width="3.5" stroke-dasharray="80 82" stroke-linecap="round" transform="rotate(-90 272 129)"/>
+
+    <!-- 分割线 & 轮次 -->
+    <line x1="18" y1="166" x2="292" y2="166" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+    <text x="18" y="190" font-size="12" fill="#475569">对话轮次</text>
+    <text x="292" y="190" font-size="12" font-weight="600" fill="#1e293b" text-anchor="end">4</text>
+
+    <!-- 刷新按钮 & 最后更新 -->
+    <rect x="18" y="212" width="60" height="24" rx="7" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="48" y="228" font-size="11" font-weight="600" fill="#4f46e5" text-anchor="middle">↻ 刷新</text>
+    <text x="292" y="228" font-size="11" fill="#64748b" text-anchor="end">最后更新：20:45:23</text>
+  </g>
+
+  <!-- 左下：迷你胶囊 -->
+  <g transform="translate(116, 368)" filter="url(#shadow)">
+    <rect width="150" height="28" rx="14" fill="#1e1b4b"/>
+    <circle cx="22" cy="14" r="4" fill="#10b981"/>
+    <text x="32" y="18" font-size="11.5" font-weight="600" fill="#ffffff">5h 96% · 周 98%</text>
+  </g>
+
+  <!-- 中间：本轮消耗总结气泡 -->
+  <g transform="translate(376, 94)" filter="url(#shadow)">
+    <rect width="246" height="196" rx="16" fill="#ffffff" stroke="#1e1b4b" stroke-width="2"/>
+    <text x="16" y="28" font-size="13" font-weight="700" fill="#1e1b4b">✦ 本轮消耗总结</text>
+    <rect x="174" y="14" width="56" height="20" rx="10" fill="#eef2ff"/>
+    <text x="202" y="28" font-size="10.5" font-weight="600" fill="#4f46e5" text-anchor="middle">已更新</text>
+
+    <text x="16" y="64" font-size="12.5" font-weight="600" fill="#0f172a">五小时消耗</text>
+    <text x="16" y="80" font-size="11" fill="#64748b">当前剩余 96%</text>
+    <text x="230" y="74" font-size="13.5" font-weight="700" fill="#4f46e5" text-anchor="end">-1%</text>
+
+    <text x="16" y="114" font-size="12.5" font-weight="600" fill="#0f172a">每周消耗</text>
+    <text x="16" y="130" font-size="11" fill="#64748b">当前剩余 98%</text>
+    <text x="230" y="124" font-size="13.5" font-weight="700" fill="#4f46e5" text-anchor="end">0%</text>
+
+    <line x1="16" y1="150" x2="230" y2="150" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+    <text x="16" y="172" font-size="11" fill="#475569">对话轮次 4</text>
+    <text x="230" y="172" font-size="11" fill="#64748b" text-anchor="end">更新于 20:45:23</text>
+  </g>
+
+  <!-- 右侧：核心特性卡片 -->
+  <g transform="translate(646, 94)" filter="url(#shadow)">
+    <rect width="178" height="292" rx="16" fill="url(#hdr)"/>
+    <text x="18" y="34" font-size="13.5" font-weight="700" fill="#ffffff">核心机制</text>
+
+    <rect x="14" y="50" width="150" height="66" rx="10" fill="rgba(255,255,255,0.1)"/>
+    <text x="24" y="72" font-size="12" font-weight="600" fill="#c7d2fe">按需查询防风控</text>
+    <text x="24" y="90" font-size="10.5" fill="#e0e7ff">默认关闭定时轮询</text>
+    <text x="24" y="105" font-size="10.5" fill="#e0e7ff">仅会话起止同步余量</text>
+
+    <rect x="14" y="128" width="150" height="66" rx="10" fill="rgba(255,255,255,0.1)"/>
+    <text x="24" y="150" font-size="12" font-weight="600" fill="#c7d2fe">9 状态情绪陪伴</text>
+    <text x="24" y="168" font-size="10.5" fill="#e0e7ff">闲置 5 分钟自动休眠</text>
+    <text x="24" y="183" font-size="10.5" fill="#e0e7ff">原创合成气泡手势音</text>
+
+    <rect x="14" y="206" width="150" height="66" rx="10" fill="rgba(255,255,255,0.1)"/>
+    <text x="24" y="228" font-size="12" font-weight="600" fill="#c7d2fe">100% 本地隐私</text>
+    <text x="24" y="246" font-size="10.5" fill="#e0e7ff">仅存 chrome.storage</text>
+    <text x="24" y="261" font-size="10.5" fill="#e0e7ff">绝不上传任何数据</text>
+  </g>
+
+  <!-- 中下：语录彩蛋提示条 -->
+  <g transform="translate(376, 312)" filter="url(#shadow)">
+    <rect width="246" height="74" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="11" font-weight="700" fill="#4f46e5">语录彩蛋（1 秒内再点 Gemini娘）</text>
+    <text x="16" y="48" font-size="11.5" fill="#1e1b4b">“谁、谁是北美豆包啦！真是的，喵！”</text>
+    <text x="16" y="64" font-size="10" fill="#94a3b8">可在设置页自定义随机语录与提示阈值</text>
+  </g>
+</svg>
